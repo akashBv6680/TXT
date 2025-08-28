@@ -1,0 +1,17 @@
+What is data science?
+Data science is a field that combines statistics, computer science, and domain-specific knowledge to extract insights from data.
+
+What are the steps in the data science process?
+The data science process typically involves the following steps: problem definition, data collection, data cleaning, data analysis, modeling, and deployment.
+
+What is machine learning?
+Machine learning is a subset of artificial intelligence that involves training algorithms to make predictions or decisions based on data.
+
+What is deep learning?
+Deep learning is a type of machine learning that involves the use of neural networks with multiple layers to analyze data.
+
+What is natural language processing?
+Natural language processing is a field that deals with the interaction between computers and humans in natural language.
+
+What is data visualization?
+Data visualization is the process of creating graphical representations of data to better understand and communicate insights.
